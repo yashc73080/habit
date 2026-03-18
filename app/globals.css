@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 42 33% 98%;
+  --foreground: 210 29% 14%;
+  --card: 0 0% 100%;
+  --border: 30 18% 88%;
+  --muted: 42 26% 94%;
+  --accent: 159 44% 40%;
+  --success: 152 58% 36%;
+  --warning: 18 80% 55%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top, rgba(80, 140, 110, 0.18), transparent 32%),
+    linear-gradient(180deg, #fcfbf7 0%, #f5f1e7 100%);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: hsl(var(--foreground));
+  background: transparent;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(86, 154, 120, 0.22);
+}
